@@ -8,6 +8,7 @@ I build production AI systems with an emphasis on **reliability, observability, 
 
 ### Selected work
 
+* [**AgentReliability**](https://github.com/negativexq/agent-reliability-platform) — Release control for AI agents that take real actions: test every version against scenarios, faults and attacks, let a versioned policy decide whether it ships, and watch production with signed tool-call receipts.
 * [**ML Platform Infrastructure**](https://github.com/negativexq/ml-platform-infrastructure) — Kubernetes ML control plane with Argo, MLflow, KServe/vLLM, canary serving, and observability · **645K load-test requests, 0 failures**
 * [**Agentic SRE**](https://github.com/negativexq/agentic-sre) — deterministic, evidence-grounded Kubernetes RCA with bounded read-only investigation, causal topology, replayable evidence, and an mTLS connector trust boundary · **35/36 injected causes identified, 0 false strong authority**
 * [**Smart Campaign Composer**](https://github.com/negativexq/smart-campaign-composer)  — Turns a marketer's plain-language brief into a validated audience and SMS/email messages with Claude or OpenAI, then sends after human approval through a rate-limited queue
