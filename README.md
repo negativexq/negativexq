@@ -21,6 +21,6 @@ I build production AI systems with an emphasis on **reliability, observability, 
 
 **Core stack:** Python · Go · Kubernetes · FastAPI · PostgreSQL · Kafka · MLflow · KServe · Argo Workflows · OpenTelemetry
 
-[**Portfolio**](https://omerfkoc.dev) · [**LinkedIn**](https://www.linkedin.com/in/omerfkoc)
+[**Portfolio**](https://omerfkoc.dev) · [**LinkedIn**](https://www.linkedin.com/in/omerfkoc) · [**Medium**](https://medium.com/@omerfkoc)
 
 > Selected repositories are pinned below ↓
